@@ -1,0 +1,14 @@
+body{
+    background: rgb(189, 188, 188);
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    background-color: aqua;
+    border-radius: 20px;
+}

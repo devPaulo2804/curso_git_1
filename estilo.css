@@ -1,0 +1,46 @@
+.login-box {
+	width: 450px;
+	margin: auto;
+	padding: 20px;
+	border: 1px solid #ccc;
+	background-color: #f2f2f2;
+	text-align: center;
+}
+
+h2 {
+	margin-top: 0;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+    text-align: left;    
+}
+
+label {
+	margin-top: 10px;
+	text-align: left;
+}
+
+input[type="text"],
+input[type="password"] {
+	padding: 10px;
+	margin-bottom: 20px;
+	border-radius: 5px;
+	border: none;
+	background-color: #ddd;
+}
+
+input[type="submit"] {
+	padding: 10px;
+	margin-top: 10px;
+	background-color: #06a1bd;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+a {
+	color: #4CAF50;
+}
